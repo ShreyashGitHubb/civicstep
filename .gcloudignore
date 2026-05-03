@@ -1,0 +1,9 @@
+node_modules/
+# Build output
+dist/
+coverage/
+*.log
+.DS_Store
+.git/
+.gitignore
+.env
