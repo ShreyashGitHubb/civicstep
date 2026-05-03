@@ -1,0 +1,7 @@
+steps:
+  - name: "gcr.io/cloud-builders/docker"
+    args: ["build", "-t", "us-central1-docker.pkg.dev/promptwars-virtual2-495216/civicstep-repo/civicstep:latest", "."]
+  - name: "gcr.io/cloud-builders/docker"
+    args: ["push", "us-central1-docker.pkg.dev/promptwars-virtual2-495216/civicstep-repo/civicstep:latest"]
+images:
+  - "us-central1-docker.pkg.dev/promptwars-virtual2-495216/civicstep-repo/civicstep:latest"
